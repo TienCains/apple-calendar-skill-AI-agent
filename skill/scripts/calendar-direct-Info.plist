@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleDevelopmentRegion</key>
+  <string>en</string>
+  <key>CFBundleDisplayName</key>
+  <string>Codex Calendar Direct</string>
+  <key>CFBundleExecutable</key>
+  <string>calendar-direct</string>
+  <key>CFBundleIdentifier</key>
+  <string>io.github.tiencains.apple-calendar-direct</string>
+  <key>CFBundleInfoDictionaryVersion</key>
+  <string>6.0</string>
+  <key>CFBundleName</key>
+  <string>Codex Calendar Direct</string>
+  <key>CFBundlePackageType</key>
+  <string>APPL</string>
+  <key>CFBundleShortVersionString</key>
+  <string>1.0</string>
+  <key>CFBundleVersion</key>
+  <string>1</string>
+  <key>LSBackgroundOnly</key>
+  <true/>
+  <key>NSCalendarsFullAccessUsageDescription</key>
+  <string>Create, verify, and search Apple Calendar events at your request.</string>
+  <key>NSCalendarsWriteOnlyAccessUsageDescription</key>
+  <string>Create Apple Calendar events at your request.</string>
+  <key>NSCalendarsUsageDescription</key>
+  <string>Manage Apple Calendar events at your request.</string>
+</dict>
+</plist>

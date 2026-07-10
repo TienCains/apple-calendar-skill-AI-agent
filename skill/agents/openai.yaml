@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple Calendar Direct"
+  short_description: "Write and verify iCloud Apple Calendar events"
+  default_prompt: "Use $apple-calendar-direct to add my natural-language schedule to Apple Calendar."
