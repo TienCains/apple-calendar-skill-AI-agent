@@ -1,4 +1,4 @@
-# Apple Calendar Direct for Codex
+# Apple Calendar skill for Codex
 
 Directly create and verify Apple Calendar events from Codex on macOS—without clicking or controlling the Calendar app.
 
